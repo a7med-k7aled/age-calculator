@@ -1,0 +1,52 @@
+body {
+    background-color: aliceblue;
+    display: block;
+}
+h1 {
+    color: blue;
+    font-size: 32px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+#hero {
+    background-color: aliceblue;
+    padding: 32px;
+    border-radius: 12px;
+}
+p,
+input,
+button {
+    font-family: Arial, sans-serif;
+}
+button {
+    background-color: #1d4ecd;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+button:hover {
+    background-color: #153eaa;
+}
+button {
+    margin-top: 7px;
+}
+input {
+    display: block;
+    padding: 12px;
+    width: 30%;
+    margin-bottom: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+input:focus {
+    background-color: aliceblue;
+    border-color: #1d4ecd;
+    outline: none;
+}
+.result {
+    color: #1d4ecd;
+}
